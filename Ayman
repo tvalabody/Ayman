@@ -71,6 +71,12 @@
         "name": "New Server",
         "url": "https://example.com",
         "enabled": true
+      },
+      {
+        "id": "server_12",
+        "name": "New Server",
+        "url": "https://example.com",
+        "enabled": true
       }
     ]
   }
