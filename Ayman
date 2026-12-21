@@ -59,6 +59,12 @@
         "name": "Ninth",
         "url": "http://freezone657.site:2052/",
         "enabled": true
+      },
+      {
+        "id": "server_10",
+        "name": "New Server",
+        "url": "https://example.com",
+        "enabled": true
       }
     ]
   }
