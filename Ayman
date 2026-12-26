@@ -1,82 +1,15 @@
-"dns_system": {
-    "enabled": true,
-    "auto_detect": true,
-    "parallel_check": true,
-    "timeout": 8,
-    "cache_server": true,
-    "retry_failed": true,
-    "servers": [
-      {
-        "id": "server_1",
-        "name": "Primary",
-        "url": "http://amlive.cc:80",
-        "enabled": true
-      },
-      {
-        "id": "server_2",
-        "name": "Secondary",
-        "url": "http://dana4kpro.com:8080",
-        "enabled": true
-      },
-      {
-        "id": "server_3",
-        "name": "Third",
-        "url": "http://fun26.xyz",
-        "enabled": true
-      },
-      {
-        "id": "server_4",
-        "name": "Fourth",
-        "url": "http://showplustv.info:80",
-        "enabled": true
-      },
-      {
-        "id": "server_5",
-        "name": "Fifth",
-        "url": "http://iqli.online",
-        "enabled": true
-      },
-      {
-        "id": "server_6",
-        "name": "Sixth",
-        "url": "http://baqiramlive.site",
-        "enabled": true
-      },
-      {
-        "id": "server_7",
-        "name": "Seventh",
-        "url": "http://km-in.org",
-        "enabled": true
-      },
-      {
-        "id": "server_8",
-        "name": "Eighth",
-        "url": "http://golden-pro-it.com:8080",
-        "enabled": true
-      },
-      {
-        "id": "server_9",
-        "name": "Ninth",
-        "url": "http://freezone657.site:2052/",
-        "enabled": true
-      },
-      {
-        "id": "server_10",
-        "name": "New Server",
-        "url": "https://example.com",
-        "enabled": true
-      },
-      {
-        "id": "server_11",
-        "name": "New Server",
-        "url": "https://example.com",
-        "enabled": true
-      },
-      {
-        "id": "server_12",
-        "name": "New Server",
-        "url": "https://example.com",
-        "enabled": true
-      }
-    ]
+{
+  "section_lock": {
+    "enabled": false,
+    "section_id": "vip",
+    "section_name": "قسم VIP",
+    "lock_type": "password",
+    "password": "19",
+    "require_authentication": true,
+    "show_lock_icon": true,
+    "locked_message": "هذا القسم محمي، يرجى إدخال رمز الدخول",
+    "wrong_password_message": "رمز الدخول غير صحيح",
+    "allow_exit": true,
+    "remember_unlock": false
   }
+}
