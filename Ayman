@@ -1,6 +1,6 @@
 {
   "section_lock": {
-    "enabled": true,
+    "enabled": false,
     "section_id": "vip",
     "section_name": "قسم VIP",
     "lock_type": "password",
